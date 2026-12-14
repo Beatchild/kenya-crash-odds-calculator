@@ -1,0 +1,26 @@
+{
+  "name": "kenya-crash-odds-calculator",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js Provably Fair SHA-256 crash multiplier verifier, real RTP hit-odds calculator, and Kenya KSh/KRA net M-Pesa payout estimator.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "kenya-crash-odds": "./cli.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "kenya",
+    "provably-fair",
+    "sha256",
+    "rtp",
+    "probability",
+    "kra-tax",
+    "mpesa",
+    "consumer-protection"
+  ],
+  "homepage": "https://kenyacrash.com/#calculator",
+  "author": "Jaba Shavishvili <jaba.shavishvili@gmail.com> (https://kenyacrash.com)",
+  "license": "MIT"
+}
